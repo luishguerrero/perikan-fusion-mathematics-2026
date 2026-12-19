@@ -35,7 +35,7 @@ The model also provides size-conditional conformal prediction, which guarantees 
 
 ## Code and data
 
-As stated in the article's Data Availability Statement, the source code, training scripts and data splits are available free of charge on request to the corresponding author. The datasets are public: LIDC-IDRI (The Cancer Imaging Archive), and LUNA25 and LNDb (Zenodo).
+The research code is in [`code/`](code/), released with the agreement of the corresponding author. Its layout, environment variables and software versions are described in [`code/README.md`](code/README.md). The datasets are public: LIDC-IDRI (The Cancer Imaging Archive), and LUNA25 and LNDb (Zenodo).
 
 ## How to cite
 
